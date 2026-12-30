@@ -4,7 +4,7 @@ Student Management System V10.0
 
 A console-based Student Management System developed in Python as a course design project.
 
-Features
+# Features
 
 - Add student information (name, gender, phone number)
 - Delete student information by ID
@@ -12,14 +12,14 @@ Features
 - Query and display all student information
 - Exit the system with confirmation
 
-Technologies Used
+# Technologies Used
 
 - Python 3
 - Lists and dictionaries for data storage
 - Functions and loops
 - Console input / output
 
-How to Run
+# How to Run
 
 1. Make sure Python 3 is installed on your computer.
 2. Download or clone this repository.
@@ -27,6 +27,10 @@ How to Run
 
 ```bash
 python student_management.py
+```
+
+# Menu
+
 Student Management System V10.0
 1. Add Student Information
 2. Delete Student Information
@@ -34,14 +38,18 @@ Student Management System V10.0
 4. Query all student information
 0. Exit the system
 
+Enter the number corresponding to the function you want to use.
+
+# project structure
+
 python-course-design/
 ├── student_management.py
 └── README.md
 
-Author
+# Author
 
-Staceigh
+Stacey
 
-Note
+# Note
 
 This project was created for learning purposes as part of a Python course design.
