@@ -30,21 +30,23 @@ python student_management.py
 ```
 
 # Menu
-
+```bash
 Student Management System V10.0
 1. Add Student Information
 2. Delete Student Information
 3. Edit Student Information
 4. Query all student information
 0. Exit the system
+```
 
 Enter the number corresponding to the function you want to use.
 
 # project structure
-
+```bash
 python-course-design/
 ├── student_management.py
 └── README.md
+```
 
 # Author
 
